@@ -24,11 +24,11 @@ import ConciergeDrawer from './ConciergeDrawer.jsx';
 import { formatINR } from '../../utils/tripHelpers.js';
 
 const TABS = [
-  { id: 'places', label: 'Best Places', icon: Compass },
-  { id: 'stays', label: 'Best Stays', icon: BedDouble },
+  { id: 'itinerary', label: 'Day Plan', icon: CalendarDays },
   { id: 'budget', label: 'Budget Split', icon: Wallet },
   { id: 'transit', label: 'Travel Route', icon: TrainFront },
-  { id: 'itinerary', label: 'Day Plan', icon: CalendarDays },
+  { id: 'stays', label: 'Best Stays', icon: BedDouble },
+  { id: 'places', label: 'Best Places', icon: Compass },
   { id: 'essentials', label: 'Essentials', icon: Backpack },
 ];
 
@@ -40,7 +40,7 @@ export default function OutputDashboard({
   onRegenerateSection,
   regenLoading,
 }) {
-  const [activeTab, setActiveTab] = useState('places');
+  const [activeTab, setActiveTab] = useState('itinerary');
   const [regenModalSection, setRegenModalSection] = useState(null);
   const [conciergeOpen, setConciergeOpen] = useState(false);
 
